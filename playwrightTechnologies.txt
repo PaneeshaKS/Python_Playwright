@@ -1,0 +1,24 @@
+Installed
+Pytest
+Pytest-Playwright
+# To install the browsers we have to execute this - playwright install
+
+########### FIXTURE #############
+We have to write our fixture inside the conftest.py file (global scope)s
+If we give "scope = 'function'" :-  then is will execute for each and every function that is available in that module
+"scope = 'module'":- This is execute only once per that module
+"scope = 'class'":- This is execute only once per that class (same as module)
+"scope = 'session'":- If I have 20 or 30 testcase
+
+######## PlayWright ########
+1. Usually the playwright execute the test cases in headless mode (by default)
+
+Basic Playwright Setup:
+browser = playwright.cromium.launch(headless = Fasle)
+context = brower.new_context()
+page = context.new_page()
+page.goto("URL")
+
+
+#### How to generate the code
+for this we have to run the command in the terminal =   playwright codegen <website>
